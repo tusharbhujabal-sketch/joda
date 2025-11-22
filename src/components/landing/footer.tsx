@@ -29,7 +29,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 text-center text-sm text-muted-foreground border-t pt-6">
-          Copyright © Vastra 2025. All Rights Reserved.
+          © Vastra 2025
         </div>
       </div>
     </footer>

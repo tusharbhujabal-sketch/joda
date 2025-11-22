@@ -6,15 +6,15 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 const testimonials = [
   {
     id: 'avatar-1',
-    name: 'Jessica L.',
-    handle: '@jess.styles',
-    quote: "Vastra is a game-changer! I wore a stunning designer dress to a wedding for a fraction of the price. The whole process was seamless.",
+    name: 'Anita',
+    handle: '@anita.styles',
+    quote: "Loved the experience! Rented a lehenga for half the price.",
   },
   {
     id: 'avatar-2',
-    name: 'Michael B.',
-    handle: '@mike.fashion',
-    quote: "I love being able to access so many styles without cluttering my closet. It's sustainable, affordable, and fun. Highly recommend!",
+    name: 'Rohan',
+    handle: '@rohan.fashion',
+    quote: "Super smooth process. Saved so much money for my event.",
   },
   {
     id: 'avatar-3',

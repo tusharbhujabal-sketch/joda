@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
   title: 'Vastra | Rent. Wear. Repeat.',
-  description: 'Vastra makes fashion accessible by letting you rent clothes from people around you.',
+  description: 'Vastra is a peer-to-peer clothing rental app where you can rent outfits from people near you—fast, affordable, and sustainable.',
 };
 
 export default function RootLayout({

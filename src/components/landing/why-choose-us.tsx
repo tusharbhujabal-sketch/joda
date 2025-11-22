@@ -6,27 +6,27 @@ const features = [
   {
     icon: <PiggyBank className="w-8 h-8 text-primary" />,
     title: 'Save Money',
-    description: 'Access a rotating closet at a fraction of the retail price.',
+    description: 'Save money by renting, not buying',
   },
   {
     icon: <Gem className="w-8 h-8 text-primary" />,
     title: 'Access Designer Wear',
-    description: 'Wear high-end fashion for special events without the high cost.',
+    description: 'Access premium & designer outfits',
   },
   {
     icon: <Recycle className="w-8 h-8 text-primary" />,
     title: 'Reduce Fashion Waste',
-    description: 'Contribute to a more sustainable, eco-friendly fashion cycle.',
+    description: 'Reduce fashion waste (eco-friendly)',
   },
   {
     icon: <ShieldCheck className="w-8 h-8 text-primary" />,
     title: 'Peer-Verified Users',
-    description: 'Rent with confidence from a community of verified members.',
+    description: 'Verified peer renters',
   },
   {
     icon: <CreditCard className="w-8 h-8 text-primary" />,
     title: 'Easy In-App Payments',
-    description: 'Secure and seamless transactions directly within the app.',
+    description: 'Fast, easy in-app process',
   },
     {
     icon: <Users className="w-8 h-8 text-primary" />,

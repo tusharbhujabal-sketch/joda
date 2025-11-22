@@ -5,18 +5,18 @@ import { Search, CalendarDays, Undo2 } from 'lucide-react';
 const steps = [
   {
     icon: <Search className="w-8 h-8 text-primary" />,
-    title: 'Step 1: Browse',
-    description: 'Explore thousands of outfits shared by real people.',
+    title: '1. Browse',
+    description: 'Discover unique outfits shared by people near you.',
   },
   {
     icon: <CalendarDays className="w-8 h-8 text-primary" />,
-    title: 'Step 2: Rent',
-    description: 'Book items for the dates you need.',
+    title: '2. Rent',
+    description: 'Book for the dates you need—easy, secure, and affordable.',
   },
   {
     icon: <Undo2 className="w-8 h-8 text-primary" />,
-    title: 'Step 3: Return',
-    description: 'Hassle-free returns with in-app tracking.',
+    title: '3. Return',
+    description: 'Simple returns with reminders and in-app tracking.',
   },
 ];
 

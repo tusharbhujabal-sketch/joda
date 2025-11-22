@@ -26,7 +26,7 @@ export function Hero() {
           Rent. Wear. Repeat.
         </h1>
         <p className="mx-auto mt-4 max-w-[700px] text-lg md:text-xl">
-          Vastra makes fashion accessible by letting you rent clothes from people around you.
+          Fashion should be accessible. Rent stylish outfits from real people around you.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button asChild size="lg">
