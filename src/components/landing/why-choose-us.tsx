@@ -40,7 +40,7 @@ export function WhyChooseUs() {
     <section id="features" className="py-16 md:py-24 bg-card">
       <div className="container mx-auto px-4 md:px-6">
         <SectionHeading
-          title="Why Choose Vastra?"
+          title="Why Choose Joda?"
           subtitle="Experience a smarter, more sustainable way to stay fashionable."
         />
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">

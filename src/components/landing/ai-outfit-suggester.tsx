@@ -131,7 +131,7 @@ export function AiOutfitSuggester() {
                     name="availableClothingItems"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>What's in your Vastra rental list?</FormLabel>
+                        <FormLabel>What's in your Joda rental list?</FormLabel>
                         <FormControl>
                           <Textarea
                             placeholder="e.g., black dress, white sneakers, denim jacket, gold hoops..."

@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container mx-auto px-4 md:px-6 py-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8">
-            <p className="text-2xl font-bold font-headline">Vastra</p>
+            <p className="text-2xl font-bold font-headline">Joda</p>
             <nav className="flex gap-4 md:gap-6 text-muted-foreground">
               <Link href="#" className="hover:text-primary transition-colors">About</Link>
               <Link href="#" className="hover:text-primary transition-colors">Contact</Link>
@@ -29,7 +29,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 text-center text-sm text-muted-foreground border-t pt-6">
-          © Vastra 2025
+          © Joda 2025
         </div>
       </div>
     </footer>

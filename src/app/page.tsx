@@ -4,7 +4,6 @@ import { HowItWorks } from '@/components/landing/how-it-works';
 import { Categories } from '@/components/landing/categories';
 import { WhyChooseUs } from '@/components/landing/why-choose-us';
 import { Testimonials } from '@/components/landing/testimonials';
-import { CtaSection } from '@/components/landing/cta-section';
 import { Footer } from '@/components/landing/footer';
 import { AiOutfitSuggester } from '@/components/landing/ai-outfit-suggester';
 
@@ -19,7 +18,6 @@ export default function Home() {
         <WhyChooseUs />
         <AiOutfitSuggester />
         <Testimonials />
-        <CtaSection />
       </main>
       <Footer />
     </div>

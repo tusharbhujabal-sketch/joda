@@ -25,11 +25,11 @@ export function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="text-2xl font-bold font-headline">
-          Vastra
+          Joda
         </Link>
         <nav className="flex items-center gap-4">
           <Button asChild>
-            <Link href="#cta">Join the Waitlist</Link>
+            <Link href="#">Join the Waitlist</Link>
           </Button>
         </nav>
       </div>

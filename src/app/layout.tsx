@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Vastra | Rent. Wear. Repeat.',
-  description: 'Vastra is a peer-to-peer clothing rental app where you can rent outfits from people near you—fast, affordable, and sustainable.',
+  title: 'Joda | Rent. Wear. Repeat.',
+  description: 'Joda is a peer-to-peer clothing rental app where you can rent outfits from people near you—fast, affordable, and sustainable.',
 };
 
 export default function RootLayout({
