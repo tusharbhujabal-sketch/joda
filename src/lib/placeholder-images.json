@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A stylish person looking at a diverse wardrobe of clothes.",
+      "imageUrl": "https://images.unsplash.com/photo-1524282745852-a463fa495a7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFzaGlvbiUyMHdhcmRyb2JlfGVufDB8fHx8MTc2MzgxMTE5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion wardrobe"
+    },
+    {
+      "id": "category-clothing",
+      "description": "A rack of fashionable clothes.",
+      "imageUrl": "https://images.unsplash.com/photo-1614990354198-b06764dcb13c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjbG90aGluZyUyMHJhY2t8ZW58MHx8fHwxNzYzNzkwMjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clothing rack"
+    },
+    {
+      "id": "category-shoes",
+      "description": "A collection of stylish shoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1635104509917-24fa4a336024?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdHlsaXNoJTIwc2hvZXN8ZW58MHx8fHwxNzYzNzk0OTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stylish shoes"
+    },
+    {
+      "id": "category-bags",
+      "description": "A display of designer handbags.",
+      "imageUrl": "https://images.unsplash.com/photo-1574271143443-3a7b2e7a36bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZXNpZ25lciUyMGhhbmRiYWdzfGVufDB8fHx8MTc2Mzc3NTg0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "designer handbags"
+    },
+    {
+      "id": "category-watches",
+      "description": "A close-up of a luxury watch.",
+      "imageUrl": "https://images.unsplash.com/photo-1604242692760-2f7b0c26856d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjB3YXRjaHxlbnwwfHx8fDE3NjM3NDc4NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury watch"
+    },
+    {
+      "id": "category-ethnic",
+      "description": "A person wearing vibrant ethnic clothing.",
+      "imageUrl": "https://images.unsplash.com/photo-1630420897726-e29b969ad5b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxldGhuaWMlMjBmYXNoaW9ufGVufDB8fHx8MTc2Mzc4NjU1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ethnic fashion"
+    },
+    {
+      "id": "category-accessories",
+      "description": "A collection of fashion accessories like sunglasses and jewelry.",
+      "imageUrl": "https://images.unsplash.com/3/www.madebyvadim.com.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXNoaW9uJTIwYWNjZXNzb3JpZXN8ZW58MHx8fHwxNzYzNzMxMjExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion accessories"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar for Jessica L.",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2Mzc0NTI0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar for Michael B.",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM4MDkyNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar for Sarah K.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYzNzI1NTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    }
+  ]
 }
