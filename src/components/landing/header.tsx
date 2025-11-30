@@ -20,7 +20,7 @@ export function Header() {
     <header
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
-        isScrolled ? "border-b border-border/60 bg-background/80 backdrop-blur-sm" : "bg-transparent"
+        isScrolled ? "border-b border-border/60 bg-background/95 backdrop-blur-sm" : "bg-transparent"
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
@@ -31,8 +31,8 @@ export function Header() {
           Joda
         </Link>
         <nav className="flex items-center gap-4">
-           <Button asChild className={cn("rounded-full transition-all", isScrolled ? '' : 'bg-opacity-80 backdrop-blur-sm border border-white/20 hover:bg-white/20')}>
-            <Link href="#early-access">Join Waitlist</Link>
+           <Button asChild variant="secondary" className="rounded-full">
+            <Link href="/login">Login</Link>
           </Button>
         </nav>
       </div>

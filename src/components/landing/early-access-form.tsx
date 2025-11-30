@@ -4,13 +4,13 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { useToast } from '@/hooks/use-toast';
 import { SectionHeading } from './section-heading';
 import { cn } from '@/lib/utils';
+import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
@@ -48,7 +48,7 @@ export function EarlyAccessForm() {
           subtitle="Be the first to experience Joda. Join our waitlist for exclusive updates."
         />
         <div className="flex justify-center">
-          <Card className="w-full max-w-lg shadow-lg bg-card">
+          <Card className="w-full max-w-lg shadow-lg bg-card/80 backdrop-blur-md border border-white/20">
             <CardHeader>
               <CardTitle className="font-headline text-center">Join the Waitlist</CardTitle>
             </CardHeader>
@@ -62,7 +62,7 @@ export function EarlyAccessForm() {
                       <FormItem>
                         <FormLabel>Full Name</FormLabel>
                         <FormControl>
-                          <Input placeholder="Your Name" {...field} />
+                          <Input placeholder="Your Name" {...field} className="bg-white/10 border-white/20 placeholder:text-white/60"/>
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -75,7 +75,7 @@ export function EarlyAccessForm() {
                       <FormItem>
                         <FormLabel>Email Address</FormLabel>
                         <FormControl>
-                          <Input placeholder="your.email@example.com" {...field} />
+                          <Input placeholder="your.email@example.com" {...field} className="bg-white/10 border-white/20 placeholder:text-white/60" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -106,8 +106,8 @@ export function EarlyAccessForm() {
                                 htmlFor="willing-yes"
                                 className={cn(
                                   "flex flex-col p-4 rounded-lg border-2 cursor-pointer transition-colors",
-                                  "hover:border-primary",
-                                  field.value === 'yes' ? "border-primary bg-primary/5" : "border-border"
+                                  "hover:border-accent",
+                                  field.value === 'yes' ? "border-accent bg-accent/10" : "border-border"
                                 )}
                               >
                                 <span className="font-semibold">Yes, I'm willing to pay ₹500</span>
@@ -122,8 +122,8 @@ export function EarlyAccessForm() {
                                 htmlFor="willing-no"
                                 className={cn(
                                   "flex flex-col p-4 rounded-lg border-2 cursor-pointer transition-colors",
-                                  "hover:border-primary",
-                                  field.value === 'no' ? "border-primary bg-primary/5" : "border-border"
+                                  "hover:border-accent",
+                                  field.value === 'no' ? "border-accent bg-accent/10" : "border-border"
                                 )}
                               >
                                 <span className="font-semibold">No, I prefer to wait</span>

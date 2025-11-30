@@ -11,8 +11,8 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         <Hero />
-        <VideoExplainer />
         <HowItWorks />
+        <VideoExplainer />
         <EarlyAccessForm />
       </main>
       <Footer />
