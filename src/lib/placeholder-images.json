@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A woman in elegant gold and red indian attire.",
-      "imageUrl": "https://images.unsplash.com/photo-1617651059473-9a1c9a491f7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmlkYW4lMjBmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fHwxNzY0NDU0MjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "indian fashion"
+      "description": "A stylish Indian clothing rental boutique.",
+      "imageUrl": "https://storage.googleapis.com/aifirebase-static-content/studio-image-generator/temp/e6d97a5b-0199-4c3e-9080-60b5266453ea.jpeg",
+      "imageHint": "indian fashion boutique"
     }
   ]
 }
