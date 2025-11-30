@@ -31,7 +31,7 @@ export function Header() {
           Joda
         </Link>
         <nav className="flex items-center gap-4">
-           <Button asChild className={cn(isScrolled ? '' : 'bg-opacity-80 backdrop-blur-sm border border-white/20')}>
+           <Button asChild className={cn("rounded-full transition-all", isScrolled ? '' : 'bg-opacity-80 backdrop-blur-sm border border-white/20 hover:bg-white/20')}>
             <Link href="#early-access">Join Waitlist</Link>
           </Button>
         </nav>

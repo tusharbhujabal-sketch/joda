@@ -7,7 +7,7 @@ import { EarlyAccessForm } from '@/components/landing/early-access-form';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-dvh bg-secondary text-foreground">
+    <div className="flex flex-col min-h-dvh bg-background text-foreground">
       <Header />
       <main className="flex-grow">
         <Hero />

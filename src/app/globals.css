@@ -16,7 +16,7 @@ body {
     --popover-foreground: 240 10% 3.9%;
     --primary: 349 71% 36%; /* Deep Ruby/Maroon for buttons */
     --primary-foreground: 0 0% 98%;
-    --secondary: 60 100% 94%; /* Soft Cream */
+    --secondary: 48 33% 94%;
     --secondary-foreground: 0 0% 9%;
     --muted: 60 100% 94%;
     --muted-foreground: 0 0% 45.1%;
@@ -62,7 +62,7 @@ body {
     @apply border-border;
   }
   body {
-    @apply bg-secondary text-foreground;
+    @apply bg-background text-foreground;
   }
 }
 
