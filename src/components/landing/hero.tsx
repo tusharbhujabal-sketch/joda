@@ -30,7 +30,7 @@ export function Hero() {
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button asChild size="lg">
-            <Link href="#cta">Join the Waitlist</Link>
+            <Link href="#ai-suggester">Join the Waitlist</Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary-foreground">
             <Link href="#categories">Explore Categories</Link>
