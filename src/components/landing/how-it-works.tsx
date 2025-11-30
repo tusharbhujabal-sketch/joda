@@ -10,7 +10,7 @@ const steps = [
   },
   {
     icon: <CalendarDays className="w-8 h-8 text-primary" />,
-    title: '2. Rent',
+    title: '2. Rent & Wear',
     description: 'Book for the dates you need—easy, secure, and affordable.',
   },
   {
@@ -31,12 +31,12 @@ export function HowItWorks() {
         <div className="grid gap-8 md:grid-cols-3">
           {steps.map((step, index) => (
             <Card key={index} className="text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
-              <CardHeader className="items-center">
+              <CardHeader className="items-center p-6">
                 <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
                   {step.icon}
                 </div>
                 <CardTitle className="font-headline">{step.title}</CardTitle>
-                <CardDescription className="text-base">{step.description}</CardDescription>
+                <CardDescription className="text-base mt-2">{step.description}</CardDescription>
               </CardHeader>
             </Card>
           ))}

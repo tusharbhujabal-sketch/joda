@@ -1,23 +1,19 @@
 import { Header } from '@/components/landing/header';
 import { Hero } from '@/components/landing/hero';
 import { HowItWorks } from '@/components/landing/how-it-works';
-import { Categories } from '@/components/landing/categories';
-import { WhyChooseUs } from '@/components/landing/why-choose-us';
-import { Testimonials } from '@/components/landing/testimonials';
 import { Footer } from '@/components/landing/footer';
-import { AiOutfitSuggester } from '@/components/landing/ai-outfit-suggester';
+import { VideoExplainer } from '@/components/landing/video-explainer';
+import { EarlyAccessForm } from '@/components/landing/early-access-form';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-dvh bg-background text-foreground">
+    <div className="flex flex-col min-h-dvh bg-secondary text-foreground">
       <Header />
       <main className="flex-grow">
         <Hero />
+        <VideoExplainer />
         <HowItWorks />
-        <Categories />
-        <WhyChooseUs />
-        <AiOutfitSuggester />
-        <Testimonials />
+        <EarlyAccessForm />
       </main>
       <Footer />
     </div>

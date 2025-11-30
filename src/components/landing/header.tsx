@@ -20,16 +20,19 @@ export function Header() {
     <header
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
-        isScrolled ? "border-b border-border/60 bg-background/80 backdrop-blur-sm" : "bg-background/0"
+        isScrolled ? "border-b border-border/60 bg-background/80 backdrop-blur-sm" : "bg-transparent"
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <Link href="/" className="text-2xl font-bold font-headline">
+        <Link href="/" className={cn(
+          "text-2xl font-bold font-headline transition-colors",
+          isScrolled ? "text-foreground" : "text-white text-shadow-sm"
+        )}>
           Joda
         </Link>
         <nav className="flex items-center gap-4">
-          <Button asChild>
-            <Link href="#">Join the Waitlist</Link>
+           <Button asChild className={cn(isScrolled ? '' : 'bg-opacity-80 backdrop-blur-sm border border-white/20')}>
+            <Link href="#early-access">Join Waitlist</Link>
           </Button>
         </nav>
       </div>
