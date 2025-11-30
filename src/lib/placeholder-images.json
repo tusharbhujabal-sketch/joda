@@ -3,7 +3,7 @@
     {
       "id": "hero",
       "description": "A stylish Indian clothing rental boutique.",
-      "imageUrl": "https://storage.googleapis.com/aifirebase-static-content/studio-image-generator/temp/e6d97a5b-0199-4c3e-9080-60b5266453ea.jpeg",
+      "imageUrl": "https://images.unsplash.com/photo-1635647562434-52119105436c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpbmlkYW4lMjBicmlkYWwlMjBmYXNoaW9ufGVufDB8fHx8MTc2Mzg4NzY4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "indian fashion boutique"
     }
   ]
