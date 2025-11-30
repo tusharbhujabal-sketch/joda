@@ -12,7 +12,7 @@ export function VideoExplainer() {
           {/* YouTube video embed */}
           <iframe
             className="absolute top-0 left-0 w-full h-full"
-            src="https://www.youtube.com/embed/dQw4w9WgXcQ" // Example video, replace with actual video ID
+            src="https://www.youtube.com/embed/WFpv5kiR_Oo" // Example video, replace with actual video ID
             title="YouTube video player"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
