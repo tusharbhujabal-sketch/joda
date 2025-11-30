@@ -4,17 +4,20 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { useToast } from '@/hooks/use-toast';
 import { SectionHeading } from './section-heading';
+import { cn } from '@/lib/utils';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
   email: z.string().email({ message: 'Please enter a valid email address.' }),
-  challenge: z.string({ required_error: 'Please select an option.' }),
+  willingToPay: z.enum(['yes', 'no'], {
+    required_error: 'You need to select an option.',
+  }),
 });
 
 export function EarlyAccessForm() {
@@ -30,7 +33,6 @@ export function EarlyAccessForm() {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
-    // Here you would typically send the data to your backend
     toast({
       title: 'Thank you for your interest!',
       description: "We've received your submission and will be in touch soon.",
@@ -58,7 +60,7 @@ export function EarlyAccessForm() {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Name</FormLabel>
+                        <FormLabel>Full Name</FormLabel>
                         <FormControl>
                           <Input placeholder="Your Name" {...field} />
                         </FormControl>
@@ -71,7 +73,7 @@ export function EarlyAccessForm() {
                     name="email"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Email</FormLabel>
+                        <FormLabel>Email Address</FormLabel>
                         <FormControl>
                           <Input placeholder="your.email@example.com" {...field} />
                         </FormControl>
@@ -79,31 +81,67 @@ export function EarlyAccessForm() {
                       </FormItem>
                     )}
                   />
-                   <FormField
-                      control={form.control}
-                      name="challenge"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>What is your biggest challenge with Indian wear?</FormLabel>
-                          <Select onValueChange={field.onChange} defaultValue={field.value}>
-                            <FormControl>
-                              <SelectTrigger>
-                                <SelectValue placeholder="Select a challenge" />
-                              </SelectTrigger>
-                            </FormControl>
-                            <SelectContent>
-                              <SelectItem value="Too Expensive">Too Expensive</SelectItem>
-                              <SelectItem value="Repeats are boring">Repeats are boring</SelectItem>
-                              <SelectItem value="Storage issues">Storage issues</SelectItem>
-                            </SelectContent>
-                          </Select>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
+                  <FormField
+                    control={form.control}
+                    name="willingToPay"
+                    render={({ field }) => (
+                      <FormItem className="space-y-3">
+                        <FormLabel>
+                          Would you be willing to pay ₹500 to join the waitlist and get 30% OFF on launch?
+                        </FormLabel>
+                        <p className="text-sm text-muted-foreground">
+                          💡 You don't have to pay now - this helps us understand serious buyers.
+                        </p>
+                        <FormControl>
+                          <RadioGroup
+                            onValueChange={field.onChange}
+                            defaultValue={field.value}
+                            className="grid grid-cols-1 gap-4 pt-2"
+                          >
+                            <FormItem>
+                              <FormControl>
+                                <RadioGroupItem value="yes" id="willing-yes" className="sr-only" />
+                              </FormControl>
+                              <FormLabel
+                                htmlFor="willing-yes"
+                                className={cn(
+                                  "flex flex-col p-4 rounded-lg border-2 cursor-pointer transition-colors",
+                                  "hover:border-primary",
+                                  field.value === 'yes' ? "border-primary bg-primary/5" : "border-border"
+                                )}
+                              >
+                                <span className="font-semibold">Yes, I'm willing to pay ₹500</span>
+                                <span className="text-sm text-muted-foreground mt-1">Get 30% OFF (Save ₹4,500) + Priority Access</span>
+                              </FormLabel>
+                            </FormItem>
+                            <FormItem>
+                              <FormControl>
+                                <RadioGroupItem value="no" id="willing-no" className="sr-only" />
+                              </FormControl>
+                              <FormLabel
+                                htmlFor="willing-no"
+                                className={cn(
+                                  "flex flex-col p-4 rounded-lg border-2 cursor-pointer transition-colors",
+                                  "hover:border-primary",
+                                  field.value === 'no' ? "border-primary bg-primary/5" : "border-border"
+                                )}
+                              >
+                                <span className="font-semibold">No, I prefer to wait</span>
+                                <span className="text-sm text-muted-foreground mt-1">Join free waitlist (Regular pricing on launch)</span>
+                              </FormLabel>
+                            </FormItem>
+                          </RadioGroup>
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
                   <Button type="submit" className="w-full" size="lg">
                     Join Waitlist
                   </Button>
+                  <p className="text-xs text-muted-foreground text-center">
+                    By joining, you agree to receive updates about Joda. Unsubscribe anytime.
+                  </p>
                 </form>
               </Form>
             </CardContent>

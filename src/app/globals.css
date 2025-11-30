@@ -20,8 +20,8 @@ body {
     --secondary-foreground: 0 0% 9%;
     --muted: 60 100% 94%;
     --muted-foreground: 0 0% 45.1%;
-    --accent: 45 100% 90%; /* Gold tint for accents */
-    --accent-foreground: 240 10% 3.9%;
+    --accent: 175 100% 27%; /* Deep Teal for selection */
+    --accent-foreground: 0 0% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 89.8%;
@@ -47,8 +47,8 @@ body {
     --secondary-foreground: 224 71% 4%;
     --muted: 215 28% 17%;
     --muted-foreground: 215 20% 65%;
-    --accent: 45 90% 80%;
-    --accent-foreground: 224 71% 4%;
+    --accent: 175 100% 37%;
+    --accent-foreground: 210 20% 98%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 20% 98%;
     --border: 215 28% 17%;
