@@ -33,9 +33,10 @@ export function EarlyAccessForm() {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
+    window.open('https://forms.gle/QYD5B5q68vvoTqxU9', '_blank');
     toast({
       title: 'Thank you for your interest!',
-      description: "We've received your submission and will be in touch soon.",
+      description: "We're redirecting you to our sign-up form.",
     });
     form.reset();
   }
