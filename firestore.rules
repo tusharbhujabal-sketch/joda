@@ -1,0 +1,62 @@
+/**
+ * This ruleset governs a Firestore database for a waitlist application.
+ *
+ * Core Philosophy:
+ * The security model is designed to be a "write-only" ledger for public submissions.
+ * It allows any user, authenticated or not, to submit an entry to the waitlist.
+ * However, to protect the privacy of all entrants, it strictly forbids any reading
+ * or modification of waitlist entries after they have been created. This ensures
+ * that the list of submitted emails cannot be publicly accessed or tampered with.
+ *
+ * Data Structure:
+ * The database consists of a single top-level collection:
+ * - /waitlist_entries/{waitlistEntryId}: Stores individual waitlist submissions.
+ *
+ * Key Security Decisions:
+ * - Public Create: Anyone can create a new waitlist entry to facilitate easy sign-up
+ *   from a public-facing website. A minimal data validation is enforced to prevent
+ *   spam or malformed requests.
+ * - No Reads or Modifications: All `get`, `list`, `update`, and `delete` operations
+ *   are explicitly denied to protect the privacy of user emails and ensure the
+ *   integrity of the submitted data.
+ * - No Ownership: Since entries are created anonymously, there is no concept of
+ *   document ownership. Security is based on the operation type, not user identity.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // -------------------------------------------------------------------------
+    // Helper Functions
+    // -------------------------------------------------------------------------
+
+    /**
+     * Performs minimal validation for a new waitlist submission.
+     * In Prototyping Mode, we only validate the presence of keys critical
+     * for the feature's function, not their types or formats. This prevents
+     * completely empty documents from being created while allowing flexibility.
+     */
+    function isAValidWaitlistSubmission() {
+      return request.resource.data.keys().hasAll(['email']);
+    }
+
+    // -------------------------------------------------------------------------
+    // Collection Rules
+    // -------------------------------------------------------------------------
+
+    /**
+     * @description Allows anyone to submit their email to a waitlist, but prevents anyone from reading, updating, or deleting entries.
+     * @path /waitlist_entries/{waitlistEntryId}
+     * @allow (create): Any user (authenticated or not) can create a new waitlist entry, as long as it contains an 'email' field.
+     * @deny (get, list, update, delete): All attempts to read or modify existing entries are denied to protect user privacy and data integrity.
+     * @principle Implements a 'write-only' collection for public data submission while ensuring data privacy after creation.
+     */
+    match /waitlist_entries/{waitlistEntryId} {
+      allow get: if false;
+      allow list: if false;
+      allow create: if isAValidWaitlistSubmission();
+      allow update: if false;
+      allow delete: if false;
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "entities": {
+    "WaitlistEntry": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "WaitlistEntry",
+      "type": "object",
+      "description": "Represents a user's entry in the Vastra waitlist.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the waitlist entry."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address of the user who joined the waitlist.",
+          "format": "email"
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "Timestamp indicating when the user joined the waitlist.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "email",
+        "timestamp"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/waitlist_entries/{waitlistEntryId}",
+        "definition": {
+          "entityName": "WaitlistEntry",
+          "schema": {
+            "$ref": "#/backend/entities/WaitlistEntry"
+          },
+          "description": "Stores waitlist entries with user email and timestamp.",
+          "params": [
+            {
+              "name": "waitlistEntryId",
+              "description": "Unique identifier for each waitlist entry."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "Based on the provided application requirements, particularly the 'Join Waitlist' feature, the following Firestore structure is recommended. A `waitlist_entries` collection will store the email addresses of users who have signed up for the waitlist. This collection is designed for simplicity and scalability, focusing solely on capturing email addresses and timestamps. The structure ensures authorization independence, as no parent document lookups are needed. QAPs (Rules are not filters) are satisfied because the read rules can be based on authentication or, in the case of public data, can allow reads to all authenticated users."
+  }
+}
