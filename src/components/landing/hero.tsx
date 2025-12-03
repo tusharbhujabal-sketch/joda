@@ -32,7 +32,7 @@ export function Hero() {
         </p>
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button asChild size="lg" className="rounded-full px-8">
-            <a href="https://forms.gle/QYD5B5q68vvoTqxU9" target="_blank" rel="noopener noreferrer">Join Waitlist</a>
+            <Link href="#early-access">Join Waitlist</Link>
           </Button>
           <Button asChild variant="outline" size="lg" className="rounded-full bg-transparent border-white/80 hover:bg-white/10 text-white px-8">
             <Link href="#explainer">

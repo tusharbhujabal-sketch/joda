@@ -11,6 +11,9 @@ import { useToast } from '@/hooks/use-toast';
 import { SectionHeading } from './section-heading';
 import { cn } from '@/lib/utils';
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
+import { useFirestore } from '@/firebase';
+import { collection } from 'firebase/firestore';
+import { addDocumentNonBlocking } from '@/firebase/non-blocking-updates';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
@@ -22,6 +25,7 @@ const formSchema = z.object({
 
 export function EarlyAccessForm() {
   const { toast } = useToast();
+  const firestore = useFirestore();
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -32,11 +36,19 @@ export function EarlyAccessForm() {
   });
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
+    if (firestore) {
+      const waitlistCollection = collection(firestore, 'waitlist_entries');
+      addDocumentNonBlocking(waitlistCollection, {
+        ...values,
+        timestamp: new Date(),
+      });
+    }
+    
     console.log(values);
-    window.open('https://forms.gle/QYD5B5q68vvoTqxU9', '_blank');
+    window.open('https://forms.gle/5b1RDdDCAnhaPZtV6', '_blank');
     toast({
-      title: 'Thank you for your interest!',
-      description: "We're redirecting you to our sign-up form.",
+      title: 'Thank you for signing up!',
+      description: "Your spot on the waitlist is saved. We're redirecting you to a quick survey.",
     });
     form.reset();
   }
